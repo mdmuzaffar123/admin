@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #5B2EFF;
+  --color-primary-dark: #4520CC;
+  --color-primary-light: #7C5CFC;
+  --color-sidebar: #0F0A1E;
+  --color-bg: #F0F2F5;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #F0F2F5;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+#root { width: 100%; height: 100vh; overflow: hidden; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+
+a { transition: color 150ms ease; }
+table { border-collapse: separate; border-spacing: 0; }
+
+/* ── Responsive grid helpers ── */
+/* Usage: add className="rg-4" and keep display/gap in inline style */
+/* The class only controls grid-template-columns so media queries can override */
+.rg-4   { grid-template-columns: repeat(4, 1fr); }
+.rg-3   { grid-template-columns: repeat(3, 1fr); }
+.rg-2   { grid-template-columns: repeat(2, 1fr); }
+.rg-2-1 { grid-template-columns: 2fr 1fr; }
+.rg-1-2 { grid-template-columns: 1fr 2fr; }
+.rg-3-2 { grid-template-columns: 3fr 2fr; }
+
+@media (max-width: 1024px) {
+  .rg-4   { grid-template-columns: repeat(2, 1fr); }
+  .rg-2-1 { grid-template-columns: 1fr; }
+  .rg-1-2 { grid-template-columns: 1fr; }
+  .rg-3-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .rg-4, .rg-3, .rg-2, .rg-2-1, .rg-1-2, .rg-3-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Mobile login: hide left branding panel ── */
+@media (max-width: 860px) {
+  .login-left { display: none !important; }
+}
+
+/* ── Mobile: hide desktop-only elements ── */
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+  .show-mobile { display: flex !important; }
+}
+.show-mobile { display: none; }
