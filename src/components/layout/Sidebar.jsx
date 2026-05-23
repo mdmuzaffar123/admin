@@ -15,6 +15,7 @@ const NAV = [
   { to: '/reviews',       icon: Star,            label: 'Reviews' },
   { to: '/analytics',     icon: BarChart3,       label: 'Analytics' },
   { to: '/notifications', icon: Bell,            label: 'Notifications' },
+  { to: '/service-categories', icon: Wrench,    label: 'Service Categories' },
   { to: '/settings',      icon: Settings,        label: 'Settings' },
 ]
 

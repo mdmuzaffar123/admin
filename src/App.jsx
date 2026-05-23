@@ -11,6 +11,7 @@ import Reviews from './pages/Reviews'
 import Analytics from './pages/Analytics'
 import Notifications from './pages/Notifications'
 import Settings from './pages/Settings'
+import ServiceCategories from './pages/ServiceCategories'
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated } = useAuthStore()
@@ -29,6 +30,7 @@ function AdminApp() {
         <Route path="/reviews" element={<Reviews />} />
         <Route path="/analytics" element={<Analytics />} />
         <Route path="/notifications" element={<Notifications />} />
+        <Route path="/service-categories" element={<ServiceCategories />} />
         <Route path="/settings" element={<Settings />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

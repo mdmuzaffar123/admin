@@ -7,7 +7,7 @@ import {
   AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip,
   ResponsiveContainer, BarChart, Bar, PieChart, Pie, Cell,
 } from 'recharts'
-import { adminApi } from '../services/api'
+import { adminApi } from '../services/api' 
 
 const MOCK = {
   stats: { totalUsers: 1247, totalWorkers: 89, totalBookings: 3842, totalRevenue: 384200, pendingWorkers: 7, totalPayout: 345800 },
